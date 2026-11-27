@@ -1,48 +1,31 @@
-<rss version="2.0">
-<channel>
-<!--Prólogo-->
-<title>Lionel messi </title>
-<link>https://estherostos.github.io/proyectofhw</link>
-<description> Historia de Lionel Messi </description>
-<category>Historia</category>
-<copyright>1º ASIR - LMSGI</copyright>
-<image>
-<url>
-https://estherostos.github.io/proyectofhw/viajes.jpg
-</url>
-<title>Viajes y más</title>
-<link>https://estherostos.github.io/proyectofhw</link>
-<width>30</width>
-<height>30</height>
-</image>
-<language>es-es</language>
-<lastBuildDate>Sun, 05 Dec 2021 12:15:00 +0100</lastBuildDate>
-<webMaster>i42osose@gmail.com</webMaster>
-<!-- Noticias del canal -->
-<item>
-<title>Londres</title>
-<description>
-En este artículo encontrará información sobre Londres
-</description>
-<link>
-https://estherostos.github.io/proyectofhw/pages/londres.html
-</link>
-<author>ososes_iesma20@iesmedinaazahara.es</author>
-<category>londres</category>
-<enclosure url="https://youtu.be/VupykmeN-xM" type="video" length="32572719"/>
-<pubDate>Sun, 05 Dec 2021 12:25:00 +0100</pubDate>
-</item>
-<item>
-<title>París</title>
-<description>
-En este artículo encontrará información sobre París
-</description>
-<link>
-https://estherostos.github.io/proyectofhw/pages/paris.html
-</link>
-<author>ososes_iesma20@iesmedinaazahara.es</author>
-<category>paris</category>
-<pubDate>Sun, 05 Dec 2021 12:25:00 +0100</pubDate>
-</item>
-</channel>
+?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Lionel Messi </title>
+        <link>https://gopoda.github.io/Cr7-GOAT/index.html</link>
+        <description>Historia ,Etapas y Records de Lionel Messi.</description>
+        <language>es-es</language>
+        <category>Historia </category>
+        <category>Records </category>
+        <lastBuildDate>Fri, 29 Nov 2026 12:50:00 +0100</lastBuildDate>
+        <atom:link href="https://gopoda.github.io/Cr7-GOAT/sindicacion/rss.xml" rel="self" type="application/rss+xml" />
+
+        <item>
+            <title> Historia — Historia y Etapas por Club</title>
+            <link>https://gopoda.github.io/Cr7-GOAT/index.html</link>
+            <description>Resumen general de la carrera de Cristiano Ronaldo y recorrido completo por Sporting CP, Manchester United, Real Madrid, Juventus, Al-Nassr y la Selección de Portugal.</description>
+            <category>Inicio</category>
+            <guid>https://gopoda.github.io/Cr7-GOAT/index.html</guid>
+            <pubDate>Thu, 12 Nov 2026 10:00:00 +0100</pubDate>
+        </item>
+
+        <item>
+            <title>Goles y Métricas — Estadísticas Oficiales</title>
+            <link>https://gopoda.github.io/Cr7-GOAT/goles.html</link>
+            <description>Desglose analítico por superficie de remate, tipo de jugada, distribución por equipos, partidos con múltiples goles y métricas biomecánicas.</description>
+            <category>Goles y Métricas</category>
+            <guid>https://gopoda.github.io/Cr7-GOAT/goles.html</guid>
+            <pubDate>Fri, 13 Nov 2026 12:00:00 +0100</pubDate>
+        </item>
+    </channel>
 </rss>
