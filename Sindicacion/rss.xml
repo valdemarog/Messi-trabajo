@@ -2,30 +2,31 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
         <title>Lionel Messi </title>
-        <link> https://valdemarog.github.io/Messi-trabajo/</link>
+        <link> https://valdemarog.github.io/Messi-trabajo/index.html/</link>
         <description>Historia ,Etapas y Records de Lionel Messi.</description>
         <language>es-es</language>
         <category>Historia </category>
         <category>Records </category>
+        <copyright> Valdemar </copyright>
         <lastBuildDate>Fri, 29 Nov 2026 12:50:00 +0100</lastBuildDate>
-        <atom:link href="https://gopoda.github.io/Cr7-GOAT/sindicacion/rss.xml" rel="self" type="application/rss+xml" />
 
         <item>
             <title> Historia — Historia y Etapas por Club</title>
-            <link>https://gopoda.github.io/Cr7-GOAT/index.html</link>
-            <description>Resumen general de la carrera de Cristiano Ronaldo y recorrido completo por Sporting CP, Manchester United, Real Madrid, Juventus, Al-Nassr y la Selección de Portugal.</description>
-            <category>Inicio</category>
-            <guid>https://gopoda.github.io/Cr7-GOAT/index.html</guid>
+            <link>https://valdemarog.github.io/Messi-trabajo/index.html</link>
+            <description>Resumen general de la carrera de Lionel Messi y recorrido completo por Barcelona,PSG , Inter Miami,y la Selección Argentina .</description>
+            <category>Historia </category>
+            <guid>https://valdemarog.github.io/Messi-trabajo/index.html </guid>
             <pubDate>Thu, 12 Nov 2026 10:00:00 +0100</pubDate>
         </item>
 
         <item>
-            <title>Goles y Métricas — Estadísticas Oficiales</title>
-            <link>https://gopoda.github.io/Cr7-GOAT/goles.html</link>
-            <description>Desglose analítico por superficie de remate, tipo de jugada, distribución por equipos, partidos con múltiples goles y métricas biomecánicas.</description>
-            <category>Goles y Métricas</category>
-            <guid>https://gopoda.github.io/Cr7-GOAT/goles.html</guid>
+            <title>Records — Estadísticas Oficiales</title>
+            <link> https://valdemarog.github.io/Messi-trabajo/records.html </link>
+            <description> Estadisticas y Trofeos Individuales de Messi .</description>
+            <category> Records </category>
+            <guid>https://valdemarog.github.io/Messi-trabajo/records.html</guid>
             <pubDate>Fri, 13 Nov 2026 12:00:00 +0100</pubDate>
+            
         </item>
     </channel>
 </rss>
