@@ -1,0 +1,114 @@
+/* TEMA DÍA: es la base de toda la página.
+   noche.css solo cambia los colores cuando el sistema está en modo oscuro. */
+
+/* COLORES: se usan con var(--nombre) */
+:root {
+  --fondo: #f4f8fc;  --texto: #222;  --tarjeta: #fff;  --borde: #d8e6f3;
+  --acento: #75aadb;  --titulo: #2b6ca3;  --enlace: #2b6ca3;  --lateral: #e3eef8;
+  --cabecera: linear-gradient(135deg, #3f7fb8, #2b6ca3);
+  --pie: #2b6ca3;  --pie-texto: #fff;  --sombra: rgba(0, 0, 0, 0.2);
+  --menu: #fff;  --menu-activo: #fff;  --menu-activo-texto: #2b6ca3;
+}
+
+* { box-sizing: border-box; }
+
+/* PÁGINA: cabecera arriba, contenido + lateral en medio, pie abajo */
+body {
+  margin: 0;
+  font-family: system-ui, Arial, sans-serif;
+  line-height: 1.6;
+  background: var(--fondo);
+  color: var(--texto);
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  grid-template-areas: "cabecera cabecera" "principal lateral" "pie pie";
+  min-height: 100vh;
+}
+
+a { color: var(--enlace); }
+
+/* CABECERA fija arriba y MENÚ */
+header {
+  grid-area: cabecera;
+  background: var(--cabecera);
+  color: #fff;
+  padding: 1rem 2rem;
+  border-bottom: 4px solid var(--acento);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+header h1 { margin: 0 0 0.5rem; }
+
+nav a {
+  color: var(--menu);
+  text-decoration: none;
+  margin-right: 0.4rem;
+  padding: 0.3rem 0.9rem;
+  border-radius: 999px;
+}
+nav a:hover, nav a.activo { background: var(--menu-activo); color: var(--menu-activo-texto); }
+
+/* CONTENIDO: cada bloque es una tarjeta */
+main { grid-area: principal; padding: 2rem; }
+h2, h3, strong { color: var(--titulo); }
+h2 { margin-top: 0; }
+
+section {
+  background: var(--tarjeta);
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  margin-bottom: 1.5rem;
+  display: flow-root;               /* la tarjeta contiene a la imagen flotante */
+}
+section h3 { margin-top: 0; }
+
+ul { list-style: none; padding: 0; margin: 0; }
+li { padding: 0.4rem 0; border-bottom: 1px solid var(--borde); }
+li:last-child { border-bottom: 0; }
+
+/* IMÁGENES */
+main img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 10 / 7;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px var(--sombra);
+  margin-top: 1rem;
+}
+.video img { aspect-ratio: 16 / 9; }
+img.trofeo { aspect-ratio: auto; object-fit: contain; width: 100%; max-width: 500px; }
+
+/* HISTORIA: la foto flota a la derecha y el texto la rodea */
+.etapa img { float: right; width: 320px; margin: 0 0 1rem 1.5rem; }
+
+/* TROFEOS Y RÉCORDS: tarjetas de dos en dos */
+.cuadricula { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; align-items: start; }
+.cuadricula section { margin: 0; }
+.cuadricula .ancho { grid-column: 1 / -1; }
+
+/* LATERAL */
+aside { grid-area: lateral; background: var(--lateral); padding: 2rem 1.5rem; }
+aside h3:first-child { margin-top: 0; }
+aside a { color: var(--titulo); }
+aside .redes { display: flex; gap: 0.8rem; }
+aside .redes li { border: 0; }
+aside img { width: 44px; }
+
+footer { grid-area: pie; background: var(--pie); color: var(--pie-texto); text-align: center; padding: 1rem; }
+
+/* PANTALLAS MEDIANAS: una sola columna de tarjetas y la foto encima del texto */
+@media (max-width: 1000px) {
+  .cuadricula { grid-template-columns: 1fr; }
+  .etapa img { float: none; width: auto; margin: 0 0 1rem; }
+}
+
+/* MÓVIL: todo apilado, cabecera no fija */
+@media (max-width: 700px) {
+  body { display: block; }
+  header { position: static; padding: 1rem; }
+  main { padding: 1rem; }
+}

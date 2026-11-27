@@ -1,0 +1,8 @@
+/* TEMA NOCHE: solo cambia los colores de dia.css (se carga en modo oscuro) */
+:root {
+  --fondo: #11161d;  --texto: #e6e6e6;  --tarjeta: #18202b;  --borde: #2a3646;
+  --titulo: #8fc1ee;  --enlace: #ff9900;  --lateral: #151c26;
+  --cabecera: linear-gradient(135deg, #1f2b3d, #1b2432);
+  --pie: #1b2432;  --pie-texto: #aab4c0;  --sombra: rgba(0, 0, 0, 0.5);
+  --menu: #cfe3f5;  --menu-activo: #75aadb;  --menu-activo-texto: #11161d;
+}
