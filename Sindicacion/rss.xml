@@ -1,32 +1,46 @@
-?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-    <channel>
-        <title>Lionel Messi </title>
-        <link> https://valdemarog.github.io/Messi-trabajo/index.html/</link>
-        <description>Historia ,Etapas y Records de Lionel Messi.</description>
-        <language>es-es</language>
-        <category>Historia </category>
-        <category>Records </category>
-        <copyright> Valdemar </copyright>
-        <lastBuildDate>Fri, 29 Nov 2026 12:50:00 +0100</lastBuildDate>
+<rss version="2.0">
+<channel>
+<title>Lionel Messi</title>
+<link>https://valdemarog.github.io/Messi-trabajo/index.html </link>
+<description>Página de homenaje a Lionel Messi</description>
+<category>futbol/deportes</category>
+<copyright>Proyecto educativo</copyright>
+<image>
+<url>https://valdemarog.github.io/Messi-trabajo/Imagenes/messi barcelona levantado.jpg </url>
+<title>Lionel Messi</title>
+<link>https://valdemarog.github.io/Messi-trabajo/index.html</link>
+<width>30</width>
+<height>30</height>
+</image>
+<language>es-es</language>
+<lastBuildDate>Sun, 29 Nov 2026 20:00:00 +0100</lastBuildDate>
+<webMaster>Valdemardiazii@gmail.com</webMaster>
 
-        <item>
-            <title> Historia — Historia y Etapas por Club</title>
-            <link>https://valdemarog.github.io/Messi-trabajo/index.html</link>
-            <description>Resumen general de la carrera de Lionel Messi y recorrido completo por Barcelona,PSG , Inter Miami,y la Selección Argentina .</description>
-            <category>Historia </category>
-            <guid>https://valdemarog.github.io/Messi-trabajo/index.html </guid>
-            <pubDate>Thu, 12 Nov 2026 10:00:00 +0100</pubDate>
-        </item>
+<item>
+<title>Historia</title>
+<description>La historia de Messi: Rosario, Barcelona, PSG, Inter Miami y Argentina</description>
+<link>https://valdemarog.github.io/Messi-trabajo/index.html</link>
+<author>Valdemardiazii@gmail.com</author>
+<category>historia</category>
+<pubDate>Sun, 29 Nov 2026 20:00:00 +0100</pubDate>
+</item>
 
-        <item>
-            <title>Records — Estadísticas Oficiales</title>
-            <link> https://valdemarog.github.io/Messi-trabajo/records.html </link>
-            <description> Estadisticas y Trofeos Individuales de Messi .</description>
-            <category> Records </category>
-            <guid>https://valdemarog.github.io/Messi-trabajo/records.html</guid>
-            <pubDate>Fri, 13 Nov 2026 12:00:00 +0100</pubDate>
-            
-        </item>
-    </channel>
+<item>
+<title>Récords</title>
+<description>Los récords de Messi: Balones de Oro, goles y Mundiales</description>
+<link>https://valdemarog.github.io/Messi-trabajo/records.html</link>
+<author>Valdemardiazii@gmail.com</author>
+<category>records</category>
+<pubDate>Sun, 29 Nov 2026 20:00:00 +0100</pubDate>
+</item>
+
+<item>
+<title>Trofeos</title>
+<description>Los 48 títulos de Messi con Barcelona, PSG, Inter Miami y Argentina</description>
+<link>https://valdemarog.github.io/Messi-trabajo/trofeos.html</link>
+<author>Valdemardiazii@gmail.com</author>
+<category>trofeos</category>
+<pubDate>Sun, 29 Nov 2026 20:00:00 +0100</pubDate>
+</item>
+</channel>
 </rss>
