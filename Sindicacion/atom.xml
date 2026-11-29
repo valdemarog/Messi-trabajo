@@ -1,0 +1,47 @@
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
+<id>https://valdemarog.github.io/Messi-trabajo</id>
+<title>Lionel Messi</title>
+<updated>2026-11-29T20:00:00+01:00</updated>
+<link rel="alternate" href="LINK_AQUI"/>
+<author>
+<name>Valdemar Jesus Diaz Barrios</name>
+<email>Valdemardiazii@gmail.com</email>
+</author>
+<category term="Futbol"/>
+
+<entry>
+<id>https://valdemarog.github.io/Messi-trabajo</id>
+<title>Historia</title>
+<updated>2026-11-29T20:00:00+01:00</updated>
+<author>
+<name>Valdemar</name>
+<email>Valdemardiazii@gmail.com</email>
+</author>
+<summary>La historia de Messi: Rosario, Barcelona, PSG, Inter Miami y Argentina</summary>
+<link rel="alternate" href="https://valdemarog.github.io/Messi-trabajo"/>
+</entry>
+
+<entry>
+<id>https://valdemarog.github.io/Messi-trabajo/records.html</id>
+<title>Récords</title>
+<updated>2026-11-29T20:00:00+01:00</updated>
+<author>
+<name>Valdemar</name>
+<email>Valdemardiazii@gmail.com</email>
+</author>
+<summary>Los récords de Messi: Balones de Oro, goles y Mundiales</summary>
+<link rel="alternate" href="https://valdemarog.github.io/Messi-trabajo/records.html"/>
+</entry>
+
+<entry>
+<id>https://valdemarog.github.io/Messi-trabajo/trofeos.html</id>
+<title>Trofeos</title>
+<updated>2026-11-29T20:00:00+01:00</updated>
+<author>
+<name>Valdemar</name>
+<email>Valdemardiazii@gmail.com</email>
+</author>
+<summary>Los 48 títulos de Messi con Barcelona, PSG, Inter Miami y Argentina</summary>
+<link rel="alternate" href="https://valdemarog.github.io/Messi-trabajo/trofeos.html"/>
+</entry>
+</feed>
