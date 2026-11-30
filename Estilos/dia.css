@@ -6,7 +6,7 @@
   --fondo: #f4f8fc;  --texto: #222;  --tarjeta: #fff;  --borde: #d8e6f3;
   --acento: #75aadb;  --titulo: #2b6ca3;  --enlace: #ff9900;  --lateral: #e3eef8;
   --cabecera: linear-gradient(135deg, #3f7fb8, #2b6ca3);
-  --pie: #2b6ca3;  --pie-texto: #fff;  --sombra: rgba(0, 0, 0, 0.2);
+  --pie: #2b6ca3;  --pie-texto: #ff9900;  --sombra: rgba(0, 0, 0, 0.2);
   --menu: #fff;  --menu-activo: #fff;  --menu-activo-texto: #2b6ca3;
 }
 
